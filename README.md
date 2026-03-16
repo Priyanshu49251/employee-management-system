@@ -11,5 +11,5 @@ A simple project to manage employee data, including CRUD operations.
 1. Clone the repository:
    ```bash
 2. Make a database in MySql Workbench
-3. 
+3. open terminal npm run dev
    git clone https://github.com/your-username/employee-management-system.git
